@@ -2,7 +2,7 @@
 
 1. 在 `src/bots/`，复制 `TemplateBot.js` 创建一个 `XXXXBot.js` 文件
 2. 在 `XXXXBot.js` 中实现 `_sendPrompt()`
-3. 把对 `XXXXBot.js` 的引用添加到 `src/App.vue` 中
+3. 把对 `XXXXBot.js` 的引用添加到 `src/bots/index.js` 中
 
 下面开始一步步介绍。假定已经 clone 了最新代码。
 
