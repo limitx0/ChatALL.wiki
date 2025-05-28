@@ -4,7 +4,7 @@ To add a AI chatbot to the project, follow these steps:
 2. In the `XXXXBot.js` file, implement the `_sendPrompt()` method. 
 3. Add a reference to `XXXXBot.js` in the `src/bots/index.js` file.
 
-Below are the detailed steps. Assumed that you have already cloned the latest code. 
+Below are the detailed steps. Assuming you have already cloned the latest code. 
 
 ## Hello world!
 
@@ -70,7 +70,7 @@ const all = [
 
 Insert your bot to the array. 
 The order of the bots in the array will be the order in which their icons are displayed in the UI. 
-\
+
 For example, if you want to add the "KnowNothing" bot between the "ChatGPT" and "Bing Chat" bots, you can do it like this:
 
 ```JavaScript
@@ -103,7 +103,7 @@ If your bot does not require login or you don't mind putting the key directly in
 ### Create a settings component
 
 In the `src/components/BotSettings/` directory, create a new file named `KnowNothingBotSettings.vue`. 
-\
+
 You can use existing settings components as templates: 
 
 1. If you only need login functionality, just copy `BardBotSettings.vue` and change import Bot from `@/bots/BardBot;` to import Bot from `@/bots/KnowNothingBot;`. 
@@ -115,8 +115,8 @@ You can use existing settings components as templates:
 
 ChatALL's settings UI is built using [Vuetify 3](https://vuetifyjs.com/). 
 Refer to the [Vuetify 3 official documentation](https://vuetifyjs.com/en/introduction/why-vuetify/) to see and test the rich components it supports. 
-\
-By referring to the existing code, you can basically get everything workin. No need for further explanation here.
+
+By referring to the existing code, you can basically get everything working. No need for further explanation here.
 
 ChatALL's settings are stored in local storage using the [`vuex-persist`](https://github.com/championswimmer/vuex-persist). It's very handy, though the documentation is not readable enough. 
 Here is a brief introduction on how to use it: 
@@ -246,7 +246,7 @@ How you send and parse messages depends on the specific chatbot. Once you receiv
 ### Implement `createConversation()`
 
 ChatALL plans to support chat history and multiple chat/thread/session/conversation (whatever you want to call it) in the future. 
-\
+
 Implementing `createConversation()` is mainly for future compatibility, and you can skip it for now. 
 
 So, let's skip this part...
